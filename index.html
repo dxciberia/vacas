@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Tarjeta de presentación digital de David Vacas Aguiló</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400;125,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { 
+      box-sizing: border-box; 
+      margin: 0; 
+      padding: 0; 
+    }
+    :root {
+      --bg-color: #000000;
+      --accent-color: #C0C0C0;
+      --text-color: #EEEEEE;
+      --focus-color: #FFFFFF;
+      --border-glow: #FFFFFF33;
+    }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Archivo', sans-serif;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+    p { 
+      line-height: 1.4; 
+    }
+    main, footer {
+      width: 100%;
+      max-width: 30rem;
+    }
+    main {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: auto;
+    }
+    #profilePhoto, #logo {
+      user-select: none;
+      -webkit-touch-callout: none; 
+    }
+    #profilePhoto {
+      width: 10rem;
+      height: 10rem;
+      border-radius: 50%;
+      object-fit: cover;
+      pointer-events: none;
+      margin-bottom: 0.5rem;
+    }
+    .name {
+      font-weight: 700;
+      font-size: clamp(1.6rem, 8vw, 2.05rem); 
+      margin: 0.5rem 0 0.2rem;
+      white-space: nowrap;
+    }
+    .jobtitle {
+      font-size: clamp(1.2rem, 5vw, 1.4rem);
+      opacity: 0.9;
+      white-space: nowrap;
+    }
+    .actions {
+      width: 100%;
+      max-width: 23.5rem; 
+      margin-top: 1.5rem;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem 1rem; 
+      justify-items: center;
+    }
+    .actionBtn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      padding: 0.25rem;
+      transition: transform 0.2s ease;
+    }
+    .actionBtn:hover { transform: scale(1.05); }
+    .actionBtn:focus-visible { outline: none; }
+    .actionBtn:focus-visible .iconWrapper {
+      outline: 3px solid var(--focus-color);
+      outline-offset: 4px;
+    }
+    .iconWrapper {
+      background-color: var(--accent-color);
+      border: 2px solid var(--bg-color);
+      box-shadow: inset 0 0 0 1px var(--border-glow);
+      border-radius: 50%;
+      width: 4rem; 
+      height: 4rem; 
+      padding: 0.85rem; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .iconWrapper svg {
+      width: 100%;
+      height: 100%;
+      stroke: var(--bg-color);
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .actionBtn p {
+      margin-top: 0.4rem;
+      font-size: 0.95rem; 
+    }
+    footer {
+      padding: 0.5rem 1rem 1rem;
+      display: flex;
+      justify-content: center;
+      margin-bottom: auto;
+    }
+    footer a { transition: opacity 0.2s ease; }
+    footer a:focus-visible {
+      outline: 3px solid var(--focus-color);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+    footer a:hover { opacity: 0.8; }
+    #logo {
+      width: 23.5rem; 
+      max-width: 100%;
+      height: auto;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img id="profilePhoto" src="foto.png" alt="Fotografía de perfil de David Vacas Aguiló" width="160" height="160">
+    <h1 class="name">David Vacas Aguiló</h1> 
+    <p class="jobtitle" lang="en">Accessibility Manager</p>
+    <p class="jobtitle" lang="en">Campus Program Lead</p>
+    <ul class="actions">
+      <li>
+        <a href="https://www.linkedin.com/in/vacas" target="_blank" rel="noopener noreferrer" class="actionBtn">
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><ellipse cx="40" cy="40" rx="4" ry="10" transform="translate(-28 -28)"/><path d="M40 50s-2-4-2-10 2-10 2-10" transform="rotate(-90 11.5 39.5)"/>
+            </svg>
+          </div>
+          <p>LinkedIn <span class="sr-only">(abre en una nueva pestaña)</span></p>
+        </a>
+      </li>
+      <li>
+        <a href="tel:+34678608054" class="actionBtn">
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M11.5 22a.952.952 0 0 1-1.052.945c-4.358-.544-7.851-4.338-8.379-8.39a.938.938 0 0 1 .936-1.046c.399-.009.847-.009 1.202-.009.388 0 .738.237.882.597l.478 1.196a.95.95 0 0 1-.21 1.025l-.107.107a.951.951 0 0 0-.181 1.091c.495.825 1.59 1.92 2.425 2.396a.927.927 0 0 0 1.066-.177c.05-.02.086-.056.122-.092a.95.95 0 0 1 1.025-.21l1.196.478c.36.144.597.494.597.882V22Z" stroke-width=".95px" transform="translate(-2.21 -26.421) scale(2.10526)"/>
+            </svg>
+          </div>
+          <p>Móvil</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://wa.me/34678608054" target="_blank" rel="noopener noreferrer" class="actionBtn">
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <path d="M5.43 4.93A9.969 9.969 0 0 1 12.5 2c5.519 0 10 4.481 10 10 0 2.76-1.12 5.26-2.93 7.07l.001.001-.003.001A9.97 9.97 0 0 1 12.5 22a9.835 9.835 0 0 1-5.005-1.354l-4.187.546.546-4.187A9.835 9.835 0 0 1 2.5 12a9.97 9.97 0 0 1 2.928-7.068l.001-.003.001.001ZM16.5 16c-4.415 0-8-3.585-8-8"/>
+            </svg>
+          </div>
+          <p>WhatsApp <span class="sr-only">(abre en una nueva pestaña)</span></p>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:david.vacas@dxc.com" class="actionBtn">
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 33.75c0-.966-.896-1.75-2-1.75H4c-1.104 0-2 .784-2 1.75v10.5c0 .966.896 1.75 2 1.75h16c1.104 0 2-.784 2-1.75v-10.5Z" stroke-width="1.86px" transform="matrix(1 0 0 1.14286 0 -32.571)"/><path d="m18 7.042-6 2.625-6-2.625" fill-rule="nonzero" stroke-width="1.86px" transform="matrix(1 0 0 1.14286 0 1.952)"/>
+            </svg>
+          </div>
+          <p>Correo</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://outlook.office.com/bookwithme/user/03e4439f7b13448c93ed456bb04cec93@dxc.com?anonymous" target="_blank" rel="noopener noreferrer" class="actionBtn">
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M19 75.111a2.13 2.13 0 0 0 1.414-.521c.375-.333.586-.785.586-1.257V61.778c0-.472-.211-.924-.586-1.257A2.13 2.13 0 0 0 19 60H5a2.13 2.13 0 0 0-1.414.521A1.683 1.683 0 0 0 3 61.778v11.555c0 .472.211.924.586 1.257A2.13 2.13 0 0 0 5 75.111h14Z" stroke-width="1.88px" transform="matrix(1 0 0 1.125 0 -63.5)"/><path d="M76 30v4" stroke-width="2px" transform="translate(-60 -28)"/><path d="M76 30v4" stroke-width="2px" transform="translate(-68 -28)"/><path d="M63 38h10" stroke-width="2px" transform="translate(-56 -28)"/>
+            </svg>
+          </div>
+          <p>Calendario <span class="sr-only">(abre en una nueva pestaña)</span></p>
+        </a>
+      </li>
+      <li>
+        <a href="https://maps.app.goo.gl/fxLY5zeHFLB4ubKw8" target="_blank" rel="noopener noreferrer" class="actionBtn"> 
+          <div class="iconWrapper" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <circle cx="12" cy="10" r="3"/><path d="M40 29c4.967 0 9 4.033 9 9 0 7-9 13-9 13s-9-6.033-9-13c0-4.967 4.033-9 9-9Z" transform="translate(-28 -28)"/>
+            </svg>
+          </div>
+          <p>Ubicación <span class="sr-only">(abre en una nueva pestaña)</span></p>
+        </a>
+      </li>
+    </ul>
+  </main>
+  <footer>
+    <a href="https://dxc.com/insights/customer-stories/banco-sabadell-advances-digital-accessibility-with-dxc" target="_blank" rel="noopener noreferrer" aria-label="Caso de éxito de accesibilidad en Banco Sabadell con DXC Technology (abre en una nueva pestaña)">
+      <img id="logo" src="logo.svg" alt="" aria-hidden="true" width="288" height="60">
+    </a>
+  </footer>
+</body>
+</html>
